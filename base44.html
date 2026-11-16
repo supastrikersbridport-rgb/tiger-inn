@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Tiger Inn, Bridport · Award-winning freehouse with rooms</title>
+<meta name="description" content="Family-run, grade II listed freehouse in the heart of Bridport. West Dorset CAMRA Pub of the Year 2026, six changing cask ales, seven en-suite rooms and the Alley Bar for private hire.">
+<link rel="icon" type="image/png" href="https://media.base44.com/images/public/6afb932a9bb947b290f9e0c4/82349af8e_tiger-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --stout:#1e1611; --stout-2:#2b2019; --gold:#d4a234; --gold-ink:#7d5c14;
+  --stone:#efede6; --ink:#261f1a; --muted:#5b524a; --rule:#d6d0c3;
+  --red:#8e2a1e; --hop:#55603d;
+  --display:'IM Fell English', Georgia, 'Times New Roman', serif;
+  --body:'Public Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--stone);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.05;margin:0}
+h2{font-size:clamp(2.4rem,5vw,3.6rem)}
+h3{font-size:1.75rem}
+p{margin:0 0 1em}
+.lede{font-size:1.15rem;color:var(--muted);max-width:56ch}
+.btn{display:inline-block;font-family:var(--body);font-weight:600;font-size:1rem;text-decoration:none;padding:.9em 1.6em;border-radius:3px;border:2px solid transparent;transition:background-color .2s,color .2s,border-color .2s}
+.btn-gold{background:var(--gold);color:var(--stout)}
+.btn-gold:hover{background:#e3b44a}
+.btn-line{border-color:rgba(239,237,230,.55);color:var(--stone)}
+.btn-line:hover{border-color:var(--stone);background:rgba(239,237,230,.08)}
+.btn-dark{background:var(--stout);color:var(--stone)}
+.btn-dark:hover{background:var(--stout-2)}
+
+/* header */
+.site-head{position:sticky;top:0;z-index:20;background:var(--stout);color:var(--stone);border-bottom:1px solid rgba(212,162,52,.25)}
+.site-head .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:78px}
+.brand img{height:62px;width:auto}
+.nav{display:flex;align-items:center;gap:28px}
+.nav a{text-decoration:none;font-size:.95rem;color:rgba(239,237,230,.85)}
+.nav a:hover{color:var(--gold)}
+.nav .btn{padding:.6em 1.2em;font-size:.92rem;color:var(--stout)}
+.menu-toggle{display:none;background:none;border:1px solid rgba(239,237,230,.4);color:var(--stone);font:inherit;font-size:.9rem;padding:.5em .9em;border-radius:3px;cursor:pointer}
+@media (max-width:900px){
+  .menu-toggle{display:block}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--stout);flex-direction:column;align-items:flex-start;gap:18px;padding:20px 20px 28px;border-bottom:1px solid rgba(212,162,52,.25)}
+  .nav.open{display:flex}
+}
+
+/* hero */
+.hero{background:var(--stout);color:var(--stone);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;align-items:center;padding-block:72px 88px}
+.hero .welcome{font-family:var(--display);font-style:italic;font-size:1.45rem;color:var(--gold);margin-bottom:10px}
+.hero h1{font-size:clamp(4rem,10vw,8.2rem);letter-spacing:-.01em;line-height:.92}
+.hero .intro{font-size:1.15rem;color:rgba(239,237,230,.82);max-width:46ch;margin:26px 0 34px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:14px}
+.hero figure{margin:0;position:relative}
+.hero figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:30% center;border-radius:2px;animation:settle 1.6s ease-out both}
+@keyframes settle{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.hero figure img{animation:none}}
+.rosette{position:absolute;left:-46px;bottom:38px;width:156px;height:156px;border-radius:50%;background:var(--gold);color:var(--stout);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 0 0 6px var(--stout),0 0 0 7px rgba(212,162,52,.6)}
+.rosette strong{font-family:var(--display);font-weight:400;font-size:1.3rem;line-height:1.02;max-width:7ch}
+.rosette span{font-size:.72rem;font-weight:600;line-height:1.25;margin-top:6px;max-width:11ch}
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;gap:44px;padding-block:48px 64px}
+  .hero figure img{aspect-ratio:4/3}
+  .rosette{left:auto;right:16px;bottom:-34px;width:128px;height:128px}
+  .rosette strong{font-size:1.12rem}
+}
+
+/* honours */
+.honours{background:var(--stout-2);color:rgba(239,237,230,.9)}
+.honours ul{list-style:none;margin:0;padding:22px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.honours li{padding:4px 24px;text-align:center;font-size:.98rem}
+.honours li+li{border-left:1px solid rgba(212,162,52,.35)}
+.honours b{display:block;font-family:var(--display);font-weight:400;font-size:1.3rem;color:var(--gold)}
+@media (max-width:760px){.honours ul{grid-template-columns:1fr}.honours li+li{border-left:0;border-top:1px solid rgba(212,162,52,.25);padding-top:14px;margin-top:10px}}
+
+section{padding-block:96px}
+@media (max-width:760px){section{padding-block:64px}}
+
+/* on the bar */
+.bar-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:64px;align-items:center}
+.bar-grid .photo img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:2px;margin-top:28px}
+.clips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.clip{position:relative;aspect-ratio:3/4;border-radius:46% 46% 14px 14px / 30% 30% 14px 14px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:18px 12px 30px;color:var(--stone);box-shadow:inset 0 0 0 3px rgba(255,255,255,.18),inset 0 0 0 7px rgba(0,0,0,.18)}
+.clip::after{content:"";position:absolute;bottom:-14px;left:50%;width:22px;height:20px;transform:translateX(-50%);background:#b9b2a4;border-radius:0 0 4px 4px}
+.clip strong{font-family:var(--display);font-weight:400;font-size:clamp(1.15rem,2.1vw,1.6rem);line-height:1.05}
+.clip small{font-size:.78rem;margin-top:10px;opacity:.85}
+.clip:nth-child(1){background:var(--red)}
+.clip:nth-child(2){background:var(--stout)}
+.clip:nth-child(3){background:var(--hop)}
+.clip:nth-child(4){background:var(--gold);color:var(--stout)}
+.clip:nth-child(5){background:#2f4a5c}
+.clip:nth-child(6){background:#5c3a24}
+.bar-note{margin-top:38px;font-size:.98rem;color:var(--muted)}
+.bar-note a{color:var(--gold-ink);font-weight:600}
+@media (max-width:900px){.bar-grid{grid-template-columns:1fr;gap:44px}}
+@media (max-width:520px){.clips{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* the pub */
+.pub{background:var(--stout);color:var(--stone)}
+.pub .lede{color:rgba(239,237,230,.78)}
+.pub-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:28px;margin-top:48px}
+.pub-grid figure{margin:0}
+.pub-grid img{width:100%;height:100%;object-fit:cover;border-radius:2px}
+.pub-grid .a{grid-column:1 / span 7;min-height:320px}
+.pub-grid .a img{height:100%}
+.pub-grid .b{grid-column:8 / span 5;display:flex;flex-direction:column;gap:28px}
+.pub-grid .b img{aspect-ratio:4/3;height:auto}
+.pub-grid figcaption{font-size:.88rem;color:rgba(239,237,230,.6);margin-top:8px}
+.notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:56px;border-top:1px solid rgba(212,162,52,.3);padding-top:36px}
+.notes h3{color:var(--gold);font-size:1.5rem;margin-bottom:8px}
+.notes p{color:rgba(239,237,230,.78);margin:0;font-size:1rem}
+@media (max-width:900px){.pub-grid{grid-template-columns:1fr}.pub-grid .a,.pub-grid .b{grid-column:auto}.notes{grid-template-columns:1fr;gap:28px}}
+
+/* rooms */
+.rooms-head{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap}
+.rooms-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:48px}
+.room img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:2px}
+.room h3{margin:20px 0 6px}
+.room p{color:var(--muted);font-size:1rem;margin-bottom:14px}
+.room .price{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--rule);padding-top:12px;font-size:.95rem;color:var(--muted)}
+.room .price b{font-family:var(--display);font-weight:400;font-size:1.7rem;color:var(--ink)}
+.stay-facts{margin-top:44px;display:flex;flex-wrap:wrap;gap:12px 40px;font-size:.98rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:22px}
+.stay-facts b{color:var(--ink);font-weight:600}
+.small-print{font-size:.85rem;color:var(--muted);margin-top:14px}
+@media (max-width:900px){.rooms-list{grid-template-columns:1fr;gap:44px}}
+
+/* alley bar */
+.alley{background:var(--stout-2);color:var(--stone)}
+.alley-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:64px;align-items:center}
+.alley-photos{display:grid;grid-template-columns:2fr 1fr;gap:16px}
+.alley-photos img{width:100%;height:100%;object-fit:cover;border-radius:2px}
+.alley-photos .main{aspect-ratio:3/4}
+.alley-photos .side{align-self:end;aspect-ratio:3/4}
+.alley .lede{color:rgba(239,237,230,.8)}
+.terms{list-style:none;margin:30px 0 34px;padding:0;border-top:1px solid rgba(212,162,52,.3)}
+.terms li{display:flex;justify-content:space-between;gap:24px;padding:14px 0;border-bottom:1px solid rgba(212,162,52,.3)}
+.terms li span:first-child{font-family:var(--display);font-size:1.35rem;color:var(--gold)}
+.terms li span:last-child{color:rgba(239,237,230,.78);text-align:right;font-size:.98rem}
+.alley .call{font-size:1rem;color:rgba(239,237,230,.78);margin-top:16px}
+.alley .call a{color:var(--gold);text-decoration:none;font-family:var(--display);font-size:1.6rem}
+@media (max-width:900px){.alley-grid{grid-template-columns:1fr;gap:44px}}
+
+/* visit */
+.visit-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:56px;align-items:start}
+.visit dl{margin:28px 0 0;display:grid;grid-template-columns:auto 1fr;gap:12px 28px}
+.visit dt{font-weight:600}
+.visit dd{margin:0;color:var(--muted)}
+.hours{margin-top:30px;width:100%;border-collapse:collapse;font-size:1rem}
+.hours caption{text-align:left;font-family:var(--display);font-size:1.6rem;padding-bottom:10px}
+.hours td{padding:9px 0;border-bottom:1px solid var(--rule)}
+.hours td:last-child{text-align:right}
+.map{border-radius:2px;overflow:hidden;min-height:440px;background:#ddd8cc}
+.map iframe{width:100%;height:100%;min-height:440px;border:0;display:block}
+@media (max-width:900px){.visit-grid{grid-template-columns:1fr}}
+
+/* footer */
+.site-foot{background:var(--stout);color:rgba(239,237,230,.75);padding:48px 0;font-size:.92rem}
+.site-foot .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.site-foot img{height:70px;width:auto}
+.site-foot nav{display:flex;gap:22px}
+.site-foot a{text-decoration:none}
+.site-foot a:hover{color:var(--gold)}
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="The Tiger Inn, back to top"><img src="https://media.base44.com/images/public/6afb932a9bb947b290f9e0c4/82349af8e_tiger-logo.png" alt="The Tiger Inn, Bridport"></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav" onclick="var n=document.getElementById('nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#bar">On the bar</a>
+      <a href="#pub">The pub</a>
+      <a href="#rooms">Rooms</a>
+      <a href="#alley">Alley Bar</a>
+      <a href="#visit">Find us</a>
+      <a class="btn btn-gold" href="https://portal.freetobook.com/reservations?w_id=24498&amp;w_tkn=jrCe64mvkHmQZ1ojYjOgsihlbBykjheEBeVBbY3qQLD48lsWTJmtZP8wo3Vjp">Book a room</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <p class="welcome">Jacquie &amp; Graham welcome you to</p>
+      <h1>The Tiger Inn</h1>
+      <p class="intro">A family-run freehouse on Barrack Street, in the heart of Bridport since the 1700s. Six changing cask ales, a fire in winter, two courtyards in summer and seven rooms upstairs.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="https://portal.freetobook.com/reservations?w_id=24498&amp;w_tkn=jrCe64mvkHmQZ1ojYjOgsihlbBykjheEBeVBbY3qQLD48lsWTJmtZP8wo3Vjp">Book a room</a>
+        <a class="btn btn-line" href="#bar">See what's on the bar</a>
+      </div>
+    </div>
+    <figure>
+      <img src="https://media.base44.com/images/public/6afb932a9bb947b290f9e0c4/1ed08345e_tiger-front.jpg" alt="The front of The Tiger Inn on Barrack Street, hung with flower baskets">
+      <div class="rosette" role="img" aria-label="West Dorset CAMRA Pub of the Year 2026"><strong>Pub of the Year</strong><span>West Dorset CAMRA 2026</span></div>
+    </figure>
+  </div>
+</section>
+
+<div class="honours">
+  <ul class="wrap">
+    <li><b>Pub of the Year 2026</b>West Dorset CAMRA</li>
+    <li><b>Good Beer Guide 2027</b>Listed again by CAMRA</li>
+    <li><b>Cask Marque</b>Five stars for beer and cellar quality</li>
+  </ul>
+</div>
+
+<section id="bar">
+  <div class="wrap bar-grid">
+    <div>
+      <h2>On the bar</h2>
+      <p class="lede" style="margin-top:18px">Six handpumps, always changing, kept to Cask Marque standard. Most of what we pour comes from West Country brewers, alongside traditional ciders and some of the best-value pints in town.</p>
+      <div class="photo"><img src="https://media.base44.com/images/public/6afb932a9bb947b290f9e0c4/4de877b9d_handpumps.jpg" alt="Handpumps lined up along the bar at The Tiger Inn"></div>
+    </div>
+    <div>
+      <div class="clips" aria-label="Breweries we have poured recently">
+        <div class="clip"><strong>Hattie Brown's</strong><small>Dorset</small></div>
+        <div class="clip"><strong>Exeter Brewery</strong><small>Devon</small></div>
+        <div class="clip"><strong>St Austell</strong><small>Cornwall</small></div>
+        <div class="clip"><strong>Cheddar Ales</strong><small>Somerset</small></div>
+        <div class="clip"><strong>Piddle Brewery</strong><small>Dorset</small></div>
+        <div class="clip"><strong>Greene King</strong><small>Suffolk</small></div>
+      </div>
+      <p class="bar-note">Some of the brewers we've poured recently. The board changes every week, so check <a href="https://www.facebook.com/tigerinndorset">our Facebook page</a> for what's on today.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pub" id="pub">
+  <div class="wrap">
+    <h2>A proper local</h2>
+    <p class="lede" style="margin-top:18px">The Tiger is a grade II listed inn with wood panelling, pump clips from the beers we've served over the years, and the kind of welcome that keeps people coming back.</p>
+    <div class="pub-grid">
+      <figure class="a"><img src="https://media.base44.com/images/public/6afb932a9bb947b290f9e0c4/2528ccfb7_main-bar.jpg" alt="The main bar, with pump clips covering the ceiling"></figure>
+      <div class="b">
+        <figure><img src="https://media.base44.com/images/public/6afb932a9bb947b290f9e0c4/994c01444_courtyard.jpg" alt="One of the two courtyard gardens"><figcaption>One of our two courtyard gardens</figcaption></figure>
+        <figure><img src="https://media.base44.com/images/public/6afb932a9bb947b290f9e0c4/892d8fe09_camra-award.jpg" alt="Holding the West Dorset CAMRA Pub of the Year 2026 certificate"><figcaption>Collecting Pub of the Year 2026</figcaption></figure>
+      </div>
+    </div>
+    <div class="notes">
+      <div><h3>Live sport</h3><p>Football and rugby on the screens, with the big games shown in every room.</p></div>
+      <div><h3>By the fire</h3><p>The fire's lit through the colder months, and our homemade mulled wine is back every winter.</p></div>
+      <div><h3>Out in the sun</h3><p>Two sheltered courtyard gardens for summer afternoons and long evenings.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="rooms">
+  <div class="wrap">
+    <div class="rooms-head">
+      <div>
+        <h2>Stay with us</h2>
+        <p class="lede" style="margin-top:18px">Seven en-suite rooms above the pub, a few minutes' walk from Bridport's markets and a short hop from West Bay and the Jurassic Coast. Every stay includes our full Tiger breakfast.</p>
+      </div>
+      <a class="btn btn-dark" href="https://portal.freetobook.com/reservations?w_id=24498&amp;w_tkn=jrCe64mvkHmQZ1ojYjOgsihlbBykjheEBeVBbY3qQLD48lsWTJmtZP8wo3Vjp">Check availability</a>
+    </div>
+    <div class="rooms-list">
+      <article class="room">
+        <img src="https://media.base44.com/images/public/6afb932a9bb947b290f9e0c4/ffa913a0d_room-luxury.jpg" alt="A luxury double room with a silver bedstead">
+        <h3>Luxury Double</h3>
+        <p>Our most spacious rooms, with a king-size bed, en-suite, TV, tea and coffee. Three to choose from.</p>
+        <div class="price"><span>From</span><span><b>£131</b> a night</span></div>
+      </article>
+      <article class="room">
+        <img src="https://media.base44.com/images/public/6afb932a9bb947b290f9e0c4/122ec3c85_room-family.jpg" alt="A bright double room with an ivory bedstead">
+        <h3>Family Room</h3>
+        <p>A king-size and a single bed, en-suite, for families or friends travelling together. Two to choose from.</p>
+        <div class="price"><span>Rates</span><span>on request</span></div>
+      </article>
+      <article class="room">
+        <img src="https://media.base44.com/images/public/6afb932a9bb947b290f9e0c4/c3b874428_room-cosy.jpg" alt="A cosy double room under the eaves">
+        <h3>Cosy Double</h3>
+        <p>A snug double under the eaves, ideal for a night or two in Bridport. Two to choose from.</p>
+        <div class="price"><span>From</span><span><b>£115</b> a night</span></div>
+      </article>
+    </div>
+    <div class="stay-facts">
+      <span><b>Check-in</b> from 3pm</span>
+      <span><b>Check-out</b> by 10.45am</span>
+      <span><b>Breakfast</b> 8.30 to 9.30am</span>
+      <span><b>Parking</b> East Street car park, two minutes' walk</span>
+    </div>
+    <p class="small-print">Prices are a guide for two guests and change with the season. Photos show a selection of our rooms.</p>
+  </div>
+</section>
+
+<section class="alley" id="alley">
+  <div class="wrap alley-grid">
+    <div class="alley-photos">
+      <img class="main" src="https://media.base44.com/images/public/6afb932a9bb947b290f9e0c4/ecaa64c6b_alley-bar.jpg" alt="The Alley Bar, lamps lit beneath a ceiling of dried hops">
+      <img class="side" src="https://media.base44.com/images/public/6afb932a9bb947b290f9e0c4/76043f22b_alley-booths.jpg" alt="Wooden booths in the Alley Bar">
+    </div>
+    <div>
+      <h2>The Alley Bar</h2>
+      <p class="lede" style="margin-top:18px">Our private bar behind the pub, under a ceiling of dried hops. A warm, quiet space for wakes and celebrations of life, birthdays and family get-togethers.</p>
+      <ul class="terms">
+        <li><span>Free to hire</span><span>No room charge</span></li>
+        <li><span>No minimum spend</span><span>Pay only for what you order at the bar</span></li>
+        <li><span>Up to 50 guests</span><span>Private, for your party only</span></li>
+        <li><span>Your own food</span><span>Bring your own, or your own caterers</span></li>
+      </ul>
+      <p class="call">To talk through a booking, call Jacquie or Graham<br><a href="tel:+441308427543">01308 427543</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap visit-grid">
+    <div>
+      <h2>Find us</h2>
+      <dl>
+        <dt>Address</dt><dd>14–16 Barrack Street, Bridport, Dorset DT6 3LY</dd>
+        <dt>Phone</dt><dd><a href="tel:+441308427543">01308 427543</a></dd>
+        <dt>Parking</dt><dd>No car park of our own. The East Street car park is two minutes away; drive to the far end for long stay.</dd>
+      </dl>
+      <table class="hours">
+        <caption>Opening times</caption>
+        <tbody>
+          <tr><td>Monday to Thursday</td><td>12pm – 11pm</td></tr>
+          <tr><td>Friday and Saturday</td><td>12pm – midnight</td></tr>
+          <tr><td>Sunday</td><td>12pm – 11pm</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="map"><iframe title="Map showing The Tiger Inn on Barrack Street, Bridport" loading="lazy" src="https://www.google.com/maps?q=50.7337197,-2.7544837&amp;z=17&amp;output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <img src="https://media.base44.com/images/public/6afb932a9bb947b290f9e0c4/82349af8e_tiger-logo.png" alt="The Tiger Inn, Bridport">
+    <nav aria-label="Social">
+      <a href="https://www.facebook.com/tigerinndorset">Facebook</a>
+      <a href="https://www.instagram.com/tigerinndorset/">Instagram</a>
+    </nav>
+    <p style="margin:0">© <span id="yr">2026</span> The Tiger Inn, Bridport</p>
+  </div>
+</footer>
+<script>document.getElementById('yr').textContent=new Date().getFullYear()</script>
+</body>
+</html>
