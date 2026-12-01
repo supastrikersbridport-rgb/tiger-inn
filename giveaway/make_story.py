@@ -1,6 +1,8 @@
 """Make the Tiger Inn giveaway winner story image (1080x1920).
 
-Usage: python3 make_story.py DAY "winning comment text" OUT.jpg [ASSET_ROOT]
+Usage: python3 make_story.py DAY "winning comment text" OUT.jpg [ASSET_ROOT] [WINNER_NAME]
+With WINNER_NAME: shows the comment as posted by that person (like Facebook does).
+Without it: leaves the comment out (so a tagged friend isn't mistaken for the winner).
 ASSET_ROOT is the folder containing giveaway/ and images/ (default: repo root next to this file).
 """
 import sys, os, re, textwrap
@@ -9,7 +11,8 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 day = int(sys.argv[1])
 comment = sys.argv[2]
 out = sys.argv[3]
-root = sys.argv[4] if len(sys.argv) > 4 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+root = sys.argv[4] if len(sys.argv) > 4 and sys.argv[4] else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+winner = sys.argv[5].strip() if len(sys.argv) > 5 else ''
 A = lambda *p: os.path.join(root, *p)
 
 W, H = 1080, 1920
@@ -94,15 +97,21 @@ av = Image.new('RGBA', (90, 90), (0, 0, 0, 0)); ad = ImageDraw.Draw(av)
 ad.ellipse([0, 0, 90, 90], fill=(190, 194, 199)); ad.ellipse([30, 16, 60, 46], fill=(245, 246, 247)); ad.ellipse([16, 52, 74, 110], fill=(245, 246, 247))
 m = Image.new('L', (90, 90), 0); ImageDraw.Draw(m).ellipse([0, 0, 90, 90], fill=255); av.putalpha(Image.composite(av.getchannel('A'), m, m))
 
-y = bubble(y, 60, av, 'Winning comment', clean(comment), 860)
-y += 34
+if winner:
+    y = bubble(y, 60, av, clean(winner), clean(comment), 860)
+    y += 34
+else:
+    f_c = font('Montserrat-SemiBold.ttf', 36)
+    for l in wrap(d, "We've replied to the lucky winner's comment on today's post. Check your notifications!", f_c, 900):
+        d.text(((W - d.textlength(l, font=f_c)) / 2, y), l, font=f_c, fill=CREAM); y += 48
+    y += 30
 
 # Tiger Inn avatar from logo
 logo = Image.open(A('images', 'logo.png')).convert('RGBA')
 la = Image.new('RGBA', (90, 90), (20, 16, 12, 255)); lg = logo.copy(); lg.thumbnail((74, 74)); la.alpha_composite(lg, ((90 - lg.width) // 2, (90 - lg.height) // 2))
 m = Image.new('L', (90, 90), 0); ImageDraw.Draw(m).ellipse([0, 0, 90, 90], fill=255); la.putalpha(m)
 reply = "Congratulations, you're today's lucky winner! Please message us to claim your prize."
-y = bubble(y, 160, la, 'The Tiger Inn Bridport', reply, 760)
+y = bubble(y, 160 if winner else 60, la, 'The Tiger Inn Bridport', reply, 760 if winner else 860)
 
 # footer banner
 f_b = font('Cinzel-Bold.ttf', 44)
