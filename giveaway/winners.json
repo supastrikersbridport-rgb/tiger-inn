@@ -72,5 +72,13 @@
     "story_posted": true,
     "story_post_id": "1171148288791947",
     "replacement_story_post_id": "2434715594001827"
+  },
+  "day-8": {
+    "date": "2026-12-08",
+    "post_id": "115739711810375_1823448056453991",
+    "winning_comment_id": "1823448056453991_1517424653825866",
+    "eligible_entries": 48,
+    "picked_at": "2026-12-08T18:05:56Z",
+    "replied": false
   }
 }
