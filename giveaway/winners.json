@@ -97,5 +97,13 @@
     "replied_at": "2026-12-09T19:14:36Z",
     "story_posted": true,
     "story_post_id": "1134410799355686"
+  },
+  "day-10": {
+    "date": "2026-12-10",
+    "post_id": "115739711810375_1823448153120648",
+    "winning_comment_id": "1823448153120648_4175979602705407",
+    "eligible_entries": 94,
+    "picked_at": "2026-12-10T18:05:52Z",
+    "replied": false
   }
 }
