@@ -116,7 +116,9 @@
     "winning_comment_id": "1823448216453975_2745390742567996",
     "eligible_entries": 47,
     "picked_at": "2026-12-11T19:06:36Z",
-    "replied": false,
-    "picked_by": "tom"
+    "replied": true,
+    "picked_by": "tom",
+    "reply_id": "1823448216453975_4329608643996433",
+    "replied_at": "2026-12-11T19:14:38Z"
   }
 }
