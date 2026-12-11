@@ -109,5 +109,13 @@
     "replied_at": "2026-12-10T19:14:36Z",
     "story_posted": true,
     "story_post_id": "1162419936719324"
+  },
+  "day-11": {
+    "date": "2026-12-11",
+    "post_id": "115739711810375_1823448216453975",
+    "winning_comment_id": "1823448216453975_2211698943073306",
+    "eligible_entries": 47,
+    "picked_at": "2026-12-11T18:05:39Z",
+    "replied": false
   }
 }
