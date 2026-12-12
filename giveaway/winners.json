@@ -129,6 +129,8 @@
     "winning_comment_id": "1823448283120635_2420620578345828",
     "eligible_entries": 128,
     "picked_at": "2026-12-12T18:31:46Z",
-    "replied": false
+    "replied": true,
+    "reply_id": "1823448283120635_1693608685470235",
+    "replied_at": "2026-12-12T19:14:37Z"
   }
 }
